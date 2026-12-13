@@ -1,7 +1,10 @@
 # Emberwick — The Lantern Labyrinth
 
-[![make.fun bounties](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounties)
-[![make.fun profile](https://img.shields.io/badge/make.fun-golden--condor--72--1249-blue)](https://make.fun/u/golden-condor-72-1249)
+[![make.fun maze bounty](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun rank](https://make.fun/badge/best-maze-game-20261212-1200/rongjiexie264-debug/emberwick-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun reward](https://make.fun/badge/best-maze-game-20261212-1200/rongjiexie264-debug/emberwick-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+
+Built for [make.fun bounties](https://make.fun/bounties) by [@golden-condor-72-1249](https://make.fun/u/golden-condor-72-1249).
 
 A moonlit maze game for the desktop browser. The moon has dropped its embers
 into an old stone labyrinth; you are the lantern-keeper. Gather enough embers
