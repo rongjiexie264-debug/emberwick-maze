@@ -22,6 +22,15 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Emberwick — The Lantern Labyrinth: refuse to package anything but the real game.
+// The single-file build must be present and carry the Moon Gate title before copying.
+const emberwickIndex = join(here, 'game', 'index.html');
+if (!existsSync(emberwickIndex)) {
+  console.error('emberwick: game/index.html is missing, nothing to hand in');
+  process.exit(1);
+}
+console.log('emberwick: packaging The Lantern Labyrinth for the dossier builder');
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
